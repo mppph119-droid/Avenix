@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+Disallow: /auth
+Disallow: /admin
+Disallow: /api/
+Disallow: /match/
+Disallow: /wallet
+Disallow: /profile
+Disallow: /my-matches
+Disallow: /notifications
+Disallow: /clans
+Disallow: /squads
+Disallow: /pvp
+Disallow: /store
+Disallow: /staff
+Disallow: /refer/
+
+Sitemap: https://fireedgex.in/sitemap.xml
