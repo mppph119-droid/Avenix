@@ -1,0 +1,6 @@
+{
+  "name": "FireEdgeX",
+  "description": "Free Fire esports tournaments, PvP challenges, clans, wallet, and FF ID marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

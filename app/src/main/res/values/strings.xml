@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">FireEdgeX</string>
+    <string name="tagline">Compete. Win. Earn.</string>
+    <string name="nav_arena">Arena</string>
+    <string name="nav_pvp">PvP</string>
+    <string name="nav_clans">Clans</string>
+    <string name="nav_store">Store</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_admin">Admin</string>
+    <string name="auth_welcome_title">Enter the FireEdgeX Arena</string>
+    <string name="auth_welcome_subtitle">Free Fire tournaments, 1v1 PvP duels, clans &amp; instant prize payouts.</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_sign_up">Create Account</string>
+    <string name="action_join_match">Join Match</string>
+    <string name="action_submit_result">Submit Result</string>
+    <string name="action_add_funds">Add Funds</string>
+    <string name="action_withdraw">Withdraw</string>
+    <string name="action_redeem">Redeem</string>
+    <string name="error_insufficient_balance">Insufficient wallet balance. Add funds to continue.</string>
+    <string name="error_invalid_credentials">Invalid email or password.</string>
+</resources>
